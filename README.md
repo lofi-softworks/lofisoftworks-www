@@ -1,22 +1,8 @@
-# LoFi Softworks — GitHub Pages Site (Minimal)
+# LowFi Vinyl Bridge
 
-This repo contains a minimal 2-page landing site for **LoFi Softworks**:
+Static GitHub Pages site served from the root of main at www.lofisoftworks.com.
+Preview with `python3 -m http.server 8000`. No build step.
 
-- `index.html` — landing page + contact form
-- `privacy.html` — privacy policy
-- `styles.css` — styling
-- `assets/` — logo + favicon
-
-## Contact form
-
-The contact form is handled by **Formspree** and posts to:
-
-- https://formspree.io/f/xpqjzayo
-
-Submissions are delivered to **lofisoftworks@gmail.com**.
-
-## GitHub Pages setup
-
-1. Push this repo to GitHub
-2. Repo Settings → **Pages**
-3. Deploy from **Branch**: `main` / `(root)`
+- index.html and bridge.css present the in-development product. Contact opens an email to LoFi Softworks.
+- assets/side-a.mp4 is a 15-second concept montage using generated stills and an original instrumental score. Product imagery is based on the Rev B design.
+- Keep privacy.html at its existing URL for app users. It uses styles.css, assets/favicon.svg and assets/lofi-softworks-transparent.png. Preserve the index.html#contact destination.

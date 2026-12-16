@@ -1,0 +1,108 @@
+* { box-sizing: border-box }
+:root { --paper: #f8f3e9; --ink: #1a1613; --orange: #ff703e; --edge: 6vw }
+body, figure, h1, h2, h3, ol { margin: 0 }
+body { background: var(--paper); color: var(--ink); font: 17px/1.55 "Helvetica Neue", Arial, sans-serif }
+a { color: inherit; text-decoration: none }
+a:hover, summary:hover, button:hover { color: #e95a28 }
+:focus-visible { outline: 3px solid #fe905e; outline-offset: 4px }
+section, footer { padding: 8vw var(--edge) }
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: max(710px, 100svh);
+  background: #120c08;
+  color: var(--paper);
+  padding-block: 0;
+}
+.scene, .hero::before { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; object-fit: cover; object-position: 59% center }
+.hero::before { content: ""; z-index: -1; background: linear-gradient(90deg,#0c0804ab,transparent 62%),linear-gradient(#0a060457,transparent 25% 72%,#0a06048c) }
+header, nav, .brand, .outline, .button, .label, .strip a, footer, .bar { display: flex; align-items: center }
+header, footer, .strip, .bar { justify-content: space-between }
+header { height: 98px; font-size: 15px; font-weight: 500; border-bottom: 1px solid #fff3 }
+.brand { gap: 10px; font-size: 34px; letter-spacing: -.065em; font-weight: 700 }
+nav { gap: 3vw }
+.outline, .button { width: fit-content; border-radius: 99px; gap: 14px }
+.outline { padding: 8px 19px; border: 1px solid #fff9 }
+.outline span { font-size: 20px }
+.outline:hover { color: var(--ink); background: var(--paper) }
+.intro { padding: 70px 0 }
+.label, li::before { gap: 12px; font: 600 12px/1.4 "Courier New", monospace; text-transform: uppercase; letter-spacing: .13em }
+i { background: var(--orange); width: 9px; height: 9px; border-radius: 50% }
+h1, h2 { font-weight: 500; line-height: .98; letter-spacing: -.068em; margin: 26px 0 }
+h1 { font-size: clamp(80px, 8.25vw, 155px) }
+em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.061em }
+.intro p { max-width: min(425px, 40vw); font-size: clamp(17px,1.35vw,22px); color: #efe9e0; text-wrap: pretty }
+.button { margin-top: 34px; background: var(--orange); color: #1b1009; font-weight: 600; font-size: 16px; padding: 17px 26px }
+.button:hover { background: #ff946a; color: var(--ink) }
+.play { border: 7px solid transparent; border-left: 11px solid; border-right: none }
+small { font: 13px monospace; border-left: 1px solid #1b100955; padding-left: 14px }
+.strip { padding: 24px 0; font-size: 11px }
+.strip a { gap: 14px }
+.strip a span { font: 24px Arial; color: var(--orange) }
+.strip > span { display: flex; align-items: center; gap: 12px }
+.strip > span::before { content: ""; width: 38px; height: 13px; background: repeating-linear-gradient(90deg,var(--orange) 0 2px, transparent 2px 5px); transform: skew(-20deg) }
+.split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 7vw; align-items: center }
+figure img, video { width: 100%; height: auto; display: block }
+figcaption.label { margin-top: 14px; font-size: 10px }
+h2 { font-size: clamp(48px,5.2vw,110px) }
+p { max-width: 49ch; opacity: .83 }
+#setup, #contact, footer, dialog { background: var(--ink); color: var(--paper) }
+ol { display: grid; grid-template-columns: repeat(3,1fr); padding: 0; gap: 5vw; list-style: none; margin-top: 5vw }
+li { border-top: 1px solid #fff4; padding-top: 20px; counter-increment: step }
+li::before { content: "0" counter(step); color: var(--orange) }
+h3 { margin-top: 32px; font-size: 26px; letter-spacing: -.04em; font-weight: 500 }
+#faq { align-items: start }
+#faq h2 { margin: 0 }
+details { border-top: 1px solid #211a1640 }
+details:last-child { border-bottom: 1px solid #211a1640 }
+summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; font-size: 20px; gap: 14px; padding: 18px 0 }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; font-size: 25px }
+details[open] summary::after { content: "−" }
+details p { margin-top: 0 }
+#contact { text-align: center; background: radial-gradient(ellipse at bottom,#472c1f, var(--ink) 75%) }
+#contact > * { margin-inline: auto; justify-content: center }
+footer { padding-block: 28px; font-size: 14px; gap: 16px; flex-wrap: wrap }
+footer span { margin-right: auto }
+dialog { padding: 0; border: none; width: min(95vw,1100px,145svh) }
+dialog::backdrop { background: #080604e8 }
+dialog p, .bar { margin: 10px 20px; max-width: none; font-size: 14px }
+button { background: none; color: inherit; border: 0; font-size: 32px; cursor: pointer }
+body:has(dialog[open]) { overflow: hidden }
+@media (min-width: 761px) and (max-aspect-ratio: 3/2) {
+  .scene { object-position: 51% center; height: 66vw; max-height: 100%; margin: auto; mask-image: linear-gradient(transparent,black 16% 85%,transparent) }
+  h1 { font-size: 7.8vw }
+  .hero::before { background: linear-gradient(90deg,#0c0804cb, #0c080455 42%,transparent 65%),linear-gradient(#10090566,transparent 25% 73%,#100905bb) }
+}
+@media (max-width: 900px) {
+  .split, ol { grid-template-columns: 1fr; gap: 36px }
+  section { padding-block: 70px }
+  h3 { margin-top: 10px }
+  nav { display: none }
+}
+@media (max-width: 760px), (max-aspect-ratio: 11/10) {
+  .hero { min-height: 100svh; background: #100b07 }
+  .scene { inset: auto 0 0; height: min(93vw,64svh); object-fit: cover; mask-image: none; object-position: 87% center }
+  .hero::before { background: linear-gradient(#100b07,transparent 40% 74%,#100b07ce); inset: auto 0 0; height: min(93vw,64svh) }
+  header { height: 75px }
+  .brand { font-size: 27px; gap: 7px }
+  .brand img { width: 32px }
+  .outline { font-size: 13px; padding: 5px 14px; gap: 7px }
+  .intro { padding: 45px 0 min(58vw,40svh) }
+  h1 { font-size: min(16vw,95px); margin: 18px 0 }
+  .intro p { max-width: 400px; font-size: 16px }
+  .button { font-size: 15px; padding: 14px 20px; margin-top: 24px }
+  .label { font-size: 10px }
+  .strip { font-size: 9px; letter-spacing: .06em; padding-block: 14px }
+  .strip > span::before { display: none }
+  .strip a { gap: 6px }
+  footer { font-size: 12px }
+  summary { font-size: 18px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+  a { transition: color .2s, background .2s }
+}
