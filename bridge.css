@@ -42,8 +42,8 @@ small { font: 13px monospace; border-left: 1px solid #1b100955; padding-left: 14
 .strip { padding: 24px 0; font-size: 11px }
 .strip a { gap: 14px }
 .strip a span { font: 24px Arial; color: var(--orange) }
-.strip > span { display: flex; align-items: center; gap: 12px }
-.strip > span::before { content: ""; width: 38px; height: 13px; background: repeating-linear-gradient(90deg,var(--orange) 0 2px, transparent 2px 5px); transform: skew(-20deg) }
+.compat { color: #ff986f; text-decoration: underline; text-underline-offset: 5px }
+#alexa { scroll-margin-top: 40px }
 .split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 7vw; align-items: center }
 figure img, video { width: 100%; height: auto; display: block }
 figcaption.label { margin-top: 14px; font-size: 10px }
@@ -97,7 +97,7 @@ body:has(dialog[open]) { overflow: hidden }
   .button { font-size: 15px; padding: 14px 20px; margin-top: 24px }
   .label { font-size: 10px }
   .strip { font-size: 9px; letter-spacing: .06em; padding-block: 14px }
-  .strip > span::before { display: none }
+  .strip a:last-child { letter-spacing: 0 }
   .strip a { gap: 6px }
   footer { font-size: 12px }
   summary { font-size: 18px }

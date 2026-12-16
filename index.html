@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LowFi Vinyl Bridge — Your vinyl. Every room.</title>
-  <meta name="description" content="Meet LowFi Vinyl Bridge, a USB-powered Wi-Fi bridge in development for listening to records beyond the turntable. Explore the design and watch the concept film.">
+  <meta name="description" content="LowFi Vinyl Bridge pairs stereo RCA inputs with Wi-Fi for multi-room vinyl listening. Explore the hardware, turntable setup and Alexa compatibility details.">
   <meta property="og:image" content="https://www.lofisoftworks.com/assets/bridge.jpg">
   <link rel="icon" href="assets/grooves.svg">
   <link rel="stylesheet" href="bridge.css">
@@ -12,7 +12,7 @@
 <body>
   <main>
     <section class="hero" id="top">
-      <img class="scene" src="assets/bridge.jpg" alt="Concept render of LowFi Vinyl Bridge beside a walnut turntable" fetchpriority="high">
+      <img class="scene" src="assets/bridge.jpg" alt="LowFi Vinyl Bridge beside a walnut turntable" fetchpriority="high">
       <header>
         <a class="brand" href="#top"><img src="assets/grooves.svg" alt="" width="40" height="40">LowFi</a>
         <nav aria-label="Main">
@@ -25,24 +25,24 @@
       <div class="intro">
         <div class="label"><i></i> LowFi Vinyl Bridge</div>
         <h1>Your vinyl.<br><em>Every room.</em></h1>
-        <p>We’re building a small Wi-Fi bridge to take the sound of your turntable from the living room to the back patio.</p>
+        <p>From the first track in the living room to the last song on the patio. LowFi Vinyl Bridge is designed for multi-room vinyl listening with Alexa.</p>
         <a class="button" href="assets/side-a.mp4" id="watch"><span class="play"></span> Watch the film <small>0:15</small></a>
       </div>
       <div class="strip label">
         <a href="#bridge"><span aria-hidden="true">↓</span> Explore the Bridge</a>
-        <span>In development</span>
+        <a href="#alexa">Alexa skill · private preview ↗</a>
       </div>
     </section>
     <section id="bridge" class="split">
       <figure>
-        <img src="assets/ports.jpg" alt="Rear design showing USB-C power, a status light and red and white RCA inputs" width="1448" height="1086">
-        <figcaption class="label">Design render &nbsp; / &nbsp; Rear view</figcaption>
+        <img src="assets/ports.jpg" alt="USB-C power, green status LED and metal stereo RCA inputs" width="1448" height="1086">
+        <figcaption class="label">USB-C power &nbsp; / &nbsp; Stereo RCA in</figcaption>
       </figure>
       <div>
         <div class="label"><i></i> The Bridge</div>
-        <h2>Keep the ritual.<br><em>Lose the leash.</em></h2>
-        <p>Pick a sleeve. Brush off the dust. Drop the needle. Then go check on dinner without missing the best part of side A.</p>
-        <p>LowFi Vinyl Bridge is designed to sit beside your turntable, take its stereo signal and send it over Wi-Fi to compatible speakers. We’re still testing playback and synchronization.</p>
+        <h2>Side A starts<br><em>in the living room.</em></h2>
+        <p>Pull a record from its sleeve. Brush off the dust. Drop the needle. By the time the bass comes in, you’re dancing in the kitchen.</p>
+        <p>LowFi Vinyl Bridge sits beside your deck. Its stereo inputs take the signal from your turntable or phono preamp. Inside, a digital converter prepares both channels for streaming over Wi-Fi.</p>
       </div>
     </section>
     <section id="setup">
@@ -50,17 +50,17 @@
       <h2>From groove to <em>speaker.</em></h2>
       <ol>
         <li><h3>Start at the deck</h3><p>The red and white RCA inputs take a line-level signal. Set your turntable to LINE or connect the output of a phono preamp.</p></li>
-        <li><h3>Power the Bridge</h3><p>USB-C supplies power. The Bridge is designed to convert the stereo signal to digital audio and stream it over Wi-Fi.</p></li>
-        <li><h3>Carry the music outside</h3><p>Our goal is one record playing in sync across the house, right out to a speaker on the patio. Speaker support is still in testing.</p></li>
+        <li><h3>Power the Bridge</h3><p>USB-C powers the Bridge. A small LED sits between the power port and the stereo inputs, out of sight while you listen.</p></li>
+        <li><h3>Choose your rooms</h3><p>Picture one Alexa speaker group for the kitchen, living room and patio, with the same record playing in sync across all three.</p><a class="compat" href="#alexa">Check Alexa compatibility ↗</a></li>
       </ol>
     </section>
     <section id="faq" class="split">
       <h2>Before you<br><em>drop the needle.</em></h2>
       <div>
         <details><summary>Will my turntable work?</summary><p>Look for a LINE output or a PHONO/LINE switch. If your deck only has a PHONO output, you’ll need a phono preamp between it and the Bridge.</p></details>
-        <details><summary>Which speakers will it support?</summary><p>We’re testing a development Alexa Music Skill. There’s no public skill yet. Echo playback, Alexa+ routing and synchronized Everywhere playback are unconfirmed. The film illustrates our goal. LowFi is independent and has no Amazon endorsement or Works with Alexa certification.</p></details>
-        <details><summary>Will I need internet access?</summary><p>Plan on it. The current design uses an online service to relay live audio. We’re still testing how sessions start and stop.</p></details>
-        <details><summary>When can I buy one?</summary><p>We’re testing the hardware and playback experience before taking orders. Pricing and a release date are still open. The product images show the proposed design.</p></details>
+        <details id="alexa" open><summary>Can I play records through Alexa?</summary><p>LowFi’s Alexa Music Skill is private. Echo playback, Alexa+ voice commands and synchronized playback through the Everywhere group aren’t confirmed. LowFi is independent and has no Amazon endorsement or Works with Alexa certification.</p></details>
+        <details><summary>Do I need internet access?</summary><p>Yes. The Bridge uses Wi-Fi and an online audio relay, so your listening setup needs an internet connection.</p></details>
+        <details><summary>How can I get a Bridge?</summary><p>Orders aren’t open. Email us with your turntable model and the rooms you’d like to connect for availability updates.</p></details>
       </div>
     </section>
     <section id="contact">
@@ -72,11 +72,15 @@
   </main>
   <footer><span>© LoFi Softworks</span><a href="privacy.html">Privacy Policy</a><a href="#top">Back to top ↑</a></footer>
   <dialog aria-labelledby="title">
-    <div class="bar"><span id="title" class="label">LowFi &nbsp; / &nbsp; Concept film</span><button aria-label="Close film">×</button></div>
-    <video controls playsinline preload="none" poster="assets/needle.jpg" src="assets/side-a.mp4" aria-label="Instrumental music follows a record from the turntable to speakers in the kitchen and on the patio."></video>
-    <p>Multi-room playback is in development. This film imagines the experience.</p>
+    <div class="bar"><span id="title" class="label">LowFi &nbsp; / &nbsp; Side A</span><button aria-label="Close film">×</button></div>
+    <video controls playsinline preload="none" poster="assets/needle.jpg" src="assets/side-a.mp4" aria-label="A record goes on the turntable. An animated sound wave connects the Bridge to a dance in the kitchen and friends on the patio."></video>
+    <p>Side A &nbsp; / &nbsp; An original instrumental by LowFi</p>
   </dialog>
   <script>
+    const alexa = document.querySelector('#alexa');
+    document.querySelectorAll('a[href="#alexa"]').forEach(link => {
+      link.addEventListener('click', () => { alexa.open = true; });
+    });
     const dialog = document.querySelector('dialog');
     const film = document.querySelector('video');
     document.querySelector('#watch').addEventListener('click', event => {
